@@ -3,6 +3,7 @@
 
 ### Opening Attack Surface Detector Tab
 Select the *Attack Surface Detector* tab
+<br>
 [[resources/asdTab.png]]
 
 ### Opening Options Page
