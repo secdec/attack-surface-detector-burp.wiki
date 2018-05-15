@@ -7,9 +7,8 @@ Clicking “Import Endpoints from Source” from the Attack Surface Detector Tab
 
 
 ## Viewing Results
-Results will be displayed in the Attack Surface Detector main tab in the endpoints table as well as the History tab and the burp Site map
+Results will be displayed in the Attack Surface Detector main tab in the endpoints table as well as the burp Site map
 [[resources/endpointsTable.png]]
-[[resources/historyTable.png]]
 [[resources/siteMap.png]]
 
 
