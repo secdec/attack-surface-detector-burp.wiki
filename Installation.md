@@ -1,6 +1,6 @@
 ## Attack Surface Detector Plugin Installation
 ### Install Burp
-1.Download and install the latest build of PortSwigger BurpSuite from http://portswigger.net/burp/ 
+1. Download and install the latest build of PortSwigger BurpSuite from http://portswigger.net/burp/ 
 ### Professional
 * Scanner functionality available.
 * The plugin will run source code analysis and seed endpoints into the target sitemap, and optionally run the spider and active scanning functionality.
