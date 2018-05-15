@@ -1,6 +1,6 @@
 ## Attack Surface Detector Plugin Installation
 ### Install Burp
-1.	Download and install the latest build of PortSwigger BurpSuite from http://portswigger.net/burp/ 
+1.Download and install the latest build of PortSwigger BurpSuite from http://portswigger.net/burp/ 
 ### Professional
 * Scanner functionality available.
 * The plugin will run source code analysis and seed endpoints into the target sitemap, and optionally run the spider and active scanning functionality.
@@ -11,7 +11,7 @@
 
 ### Building Attack Surface Detector
 1.  Install Maven. - https://maven.apache.org/install.html
-2. Clone Attack Surface Detector repository - https://github.com/secdec/attack-surface-detector-zap 
+2. Clone Attack Surface Detector repository - https://github.com/secdec/attack-surface-detector-burp 
 3. Navigate to the Source Code Directory, open terminal and run the command `mvn clean package`
 4. The plugin will be located in the target folder named attacksurfacedetector-release-#.jar
 
