@@ -10,10 +10,11 @@
 
 
 ### Install Attack Surface Detector Plugin
-1. Launch Burp
-1. Navigate to the *Extender* tab 
-2. Click Add in *Burp Extensions* section
-3. In the popup, browse to attacksurfacedetector-release-#.jar (Note: The plugin file must be named attacksuracedetector-release-#.jar, where "#" is some number. This should be the default name when you download/grab the plugin.)
+1. Download latest Attack Surface Detector Burp addon file from https://github.com/secdec/attack-surface-detector-burp/releases
+2. Launch Burp
+3. Navigate to the *Extender* tab 
+4. Click Add in *Burp Extensions* section
+5. In the popup, browse to attacksurfacedetector-release-#.jar (Note: The plugin file must be named attacksuracedetector-release-#.jar, where "#" is some number. This should be the default name when you download/grab the plugin.)
 4. Click Open 
 5. Notice a new tab should now be available *Attack Surface Detector*
 
