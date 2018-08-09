@@ -11,7 +11,7 @@ In the header of the *Attack Surface Detector tab*, select the *options* tab, an
 
 Select the *Browse* button and locate the source code you wish to analyze. (.zip or source code directory)
 <br>
-[[resources/chooserDir.png]] [[resources/chooserJSON.png]]
+[[resources/chooserJSON.png]]
 
 The user is now ready to configure the target URL.
 
