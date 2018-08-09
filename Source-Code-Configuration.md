@@ -9,7 +9,7 @@ Select the *Attack Surface Detector* tab
 In the header of the *Attack Surface Detector tab*, select the *options* tab, and an options page will be shown.
 [[resources/optionsDialogV2.png]]
 
-Select the *Browse* button and locate the source code you wish to analyze. (.zip , .war or source code directory)
+Select the *Browse* button and locate the source code you wish to analyze. (.zip | .war or source code directory)
 <br>
 [[resources/chooserDir.png]] [[resources/chooserZip.png]] [[resources/chooserWar.png]]
 
