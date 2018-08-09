@@ -17,7 +17,7 @@ The user is now ready to configure the target URL.
 
 
 
-### Optional: Configure Comparison Source Code
-A user may wish to point at a previous version of the same source code in the *Source code to compare* field. If this feature is used, the generated endpoints will be compared, with the differences displayed in the *endpoints table*.
+### Optional: Configure Comparison CLI JSON
+A user may wish to point at a previous version of the same web application in the *Comparison endpoint JSON* field. If this feature is used, the generated endpoints will be compared, with the differences displayed in the *endpoints table*.
 
 
