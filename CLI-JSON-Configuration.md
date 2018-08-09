@@ -1,4 +1,4 @@
-## Configuring Source Code Location
+## Configuring CLI JSON Location
 
 ### Opening Attack Surface Detector Tab
 Select the *Attack Surface Detector* tab
