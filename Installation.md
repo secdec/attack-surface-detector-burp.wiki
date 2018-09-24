@@ -4,7 +4,7 @@
 ### Professional
 * Scanner functionality available.
 * The plugin will run source code analysis and seed endpoints into the target sitemap, and optionally run the spider and active scanning functionality.
-### Free
+### Community
 * Scanner unavailable
 * Plugin will run source code analysis and send seeded endpoints to *Target* and *Spider*; Scanner will not run
 
