@@ -27,3 +27,4 @@
 4. Select the 'BApp Store' sub tab
 5. Select 'Attack Surface Detector'
 6. Click install
+7. Notice a new tab should now be available *Attack Surface Detector*
