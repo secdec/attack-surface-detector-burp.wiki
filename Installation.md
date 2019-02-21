@@ -9,7 +9,7 @@
 * Plugin will run source code analysis and send seeded endpoints to *Target* and *Spider*; Scanner will not run
 
 
-### Install Attack Surface Detector Plugin
+### Install Attack Surface Detector Plugin Manually
 1. Download latest Attack Surface Detector Burp addon file from https://github.com/secdec/attack-surface-detector-burp/releases
 2. Launch Burp
 3. Navigate to the *Extender* tab 
@@ -19,3 +19,11 @@
 5. Notice a new tab should now be available *Attack Surface Detector*
 
 
+### Install Attack Surface Detector Plugin from BApp store
+
+1. Download and install the latest version of Burp
+2. Launch Burp
+3. Select the 'Extender' tab
+4. Select the 'BApp Store' sub tab
+5. Select 'Attack Surface Detector'
+6. Click install
