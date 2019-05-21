@@ -2,7 +2,7 @@
 
 
 ### Introduction
-The Attack Surface Difference Generator is a feature built into the Burp plugin that allows the user to point eh Attack Surface Detector at two separate versions of the same application to gain better insight into the changes made between versions. The Attack Surface Detector will discover endpoints and parameters as usual but will will do so for both versions and pass the discovered data the Difference Generator which will then compare the data sets of both versions. The Difference Generator will highlight the changes to parameters indicating weather they are new/modified/or deleted. The Difference Generator will also highlight new/modified endpoints and make requests to the application server based on this information
+The Attack Surface Difference Generator is a feature built into the Burp plugin that allows the user to point the Attack Surface Detector at two separate versions of the same application to gain better insight into the changes made between versions. The Attack Surface Detector will discover endpoints and parameters as usual but will will do so for both versions and pass the discovered data the Difference Generator which will then compare the data sets of both versions. The Difference Generator will highlight the changes to parameters indicating weather they are new/modified/or deleted. The Difference Generator will also highlight new/modified endpoints and make requests to the application server based on this information
 
 
 ## Configuration
