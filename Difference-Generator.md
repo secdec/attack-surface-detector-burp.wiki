@@ -6,13 +6,13 @@ The Attack Surface Difference Generator is a feature built into the Burp plugin 
 
 
 ## Configuration
-To configure the Difference Generator you would follow the standard Attack Surface Detector configuration steps but would also select a comparison code base or JSON endpoint output in the options tab
+To configure the Difference Generator you would follow the standard Attack Surface Detector configuration steps but would also select a comparison code base or JSON endpoint output in the Options tab
 
 [[resources/DiffGenConfiguration.png]]
 
 
 ## Viewing Results
-Results will be displayed in *the Attack Surface Detector main tab* in the endpoints table, and the *Burp Site Map.* 
+Results will be displayed in *the Attack Surface Detector Main tab* in the endpoints table, and the *Burp Site Map.* 
 
 ### Endpoints Table
 Endpoints in the table will be marked as new or modified in the right most column. Selecting any of these endpoints will display the endpoint details below and will show the parameter/endpoint differences. 
