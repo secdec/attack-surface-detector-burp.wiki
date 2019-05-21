@@ -7,7 +7,8 @@ The Attack Surface Difference Generator is a feature built into the OWASP ZAP pl
 
 ## Configuration
 To configure the Difference Generator you would follow the steps you would normally but would also select a comparison code base or JSON endpoint output in the options tab
-[[resources/endpointsTable.png]]
+
+[[resources/DiffGenConfiguration.png]]
 
 
 ## Viewing Results
@@ -15,9 +16,10 @@ Results will be displayed in *the Attack Surface Detector main tab* in the endpo
 
 ### Endpoints Table
 Endpoints in the table will be marked as new or modified in the right most column. Selecting any of these endpoints will display the endpoint details below and will show the parameter/endpoint differences. 
-[[resources/siteMap.png]]
+
+[[resources/DiffGenEndpointsTable.png]]
 
 ### Burp Site Map
 Requests in the *Burp Site Map.* will be given a unique highlight and comment. New Endpoints will be highlighted in orange, modified endpoints will be highlighted in purple and endpoints that have not changed will be highlighted in blue.
 
-[[resources/selectedEndpoint.png]]
+[[resources/DiffGenSiteMap.png]]
